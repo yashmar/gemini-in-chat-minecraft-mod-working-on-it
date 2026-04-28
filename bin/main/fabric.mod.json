@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "gemini-chat",
+  "version": "1.0.0",
+  "name": "Gemini Chat",
+  "description": "Chat with Gemini AI in-game using /gemini",
+  "authors": ["Cheese"],
+  "environment": "*",
+  "entrypoints": {
+    "server": ["com.geminimod.GeminiMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "fabric-api": "*",
+    "minecraft": "26.1.2"
+  }
+}
